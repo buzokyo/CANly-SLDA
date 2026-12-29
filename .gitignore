@@ -1,0 +1,16 @@
+/build/
+/ui/build-arm/
+/ui/test_*
+!/ui/test_*.cpp
+/ui/slda-*
+/receiver/cluster-resources/
+*.o
+*.bin
+*.pcap
+*.pcapng
+*.log
+*.wav
+*.argb
+*.so
+*.so.*
+/systemd/config

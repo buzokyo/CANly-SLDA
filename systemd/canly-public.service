@@ -1,0 +1,13 @@
+[Unit]
+Description=CANly SLDA developer example (manual enable)
+After=dbus.socket
+ConditionPathExists=/var/opt/bosch/dynamic/canly-public/config
+
+[Service]
+Type=simple
+ExecStart=/bin/sh /var/opt/bosch/dynamic/canly-public/start-canly-public.sh
+Restart=no
+TimeoutStopSec=10
+
+[Install]
+WantedBy=late-services.target

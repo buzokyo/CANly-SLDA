@@ -1,0 +1,4 @@
+# Confirm this identity is unused on your own unit before assigning it.
+# 9001 was used on the development unit; do not copy it blindly.
+CLIENT_ID=
+APP_MODE=hello
