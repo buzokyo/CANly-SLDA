@@ -5,7 +5,7 @@ infotainment system (Linux on i.MX6). This repository is intended for independen
 developers who want to build their own applications, not as an official CANly
 release or a replacement for the factory firmware.
 
-![CANly running on a development SLDA](screenshots/development-hud.jpg)
+<img src="screenshots/development-hud.jpg" alt="CANly running on a development SLDA" width="560">
 
 *Photo of the private development HUD on a real Suzuki Vitara. The public
 snapshot is a separate, older source baseline with simplified artwork and
